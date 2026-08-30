@@ -1,8 +1,10 @@
+
+
 # Frontend mediante React Redux y Typescript
 ## Descripción leve del proyecto
 Esta es la base de proyecto para desarrollar webs mediante React, Redux y Typescript. Están configurados también todos los elementos necesarios para hacer la compilación. También está configurado docker con nginx para funcionar como un proxy inverso para conectar con la API del Backend.
 
-Hay otras funciones incorporadas como el testing con Enzyme, Jest y Sion. Además de esto hay un Linter de typescript incorporado y otros elementos como DotEnv.
+Hay otras funciones incorporadas como el testing con Enzyme, Jest y Sinon. Además de esto hay un Linter de typescript incorporado y otros elementos como DotEnv.
 - Version de la documentación: 0.0.1
 
 ## Indice
